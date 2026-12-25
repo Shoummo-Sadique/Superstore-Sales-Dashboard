@@ -72,5 +72,5 @@ Excel Tables, pivot tables and pivot charts, formulas (`SUM`, `COUNTA`, `UNIQUE`
 ## Author
 
 Shoummo Sadique
-EECE student, MIST
+EEE student, MIST
 [LinkedIn](https://www.linkedin.com/in/shoummo)
